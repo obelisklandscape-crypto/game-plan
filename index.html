@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Game Plan · Dean · Gio · Augie · Chronos</title>
+<style>
+:root{--bg:#0d0e11;--card:#16181d;--line:#262a33;--tx:#e9ecf1;--mut:#98a0ad;--acc:#7cc4ff;--ok:#5fd38d;--warn:#ffb547;--hot:#ff6b6b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.45 -apple-system,system-ui,Segoe UI,Roboto,sans-serif;padding:16px 14px 60px;max-width:760px;margin:auto}
+h1{font-size:22px;margin:4px 0 2px}h2{font-size:17px;margin:26px 0 8px;color:var(--acc)}.sub{color:var(--mut);font-size:13px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0}
+.task{display:flex;gap:10px;align-items:flex-start;padding:9px 0;border-top:1px solid var(--line)}.task:first-of-type{border-top:0}
+.task input{width:22px;height:22px;margin-top:2px;flex:none;accent-color:var(--ok)}
+.t{font-variant-numeric:tabular-nums;color:var(--mut);font-size:13px;min-width:54px;flex:none;margin-top:2px}
+.who{display:inline-block;font-size:11px;font-weight:700;border-radius:6px;padding:1px 6px;margin-left:4px;vertical-align:1px}
+.D{background:#2b3f5c;color:#9fd0ff}.G{background:#2d4b35;color:#9ff0b6}.A{background:#4d3b22;color:#ffd08a}.C{background:#3d2d55;color:#d4b5ff}.ALL{background:#333;color:#ddd}
+.note{color:var(--mut);font-size:13.5px;margin-top:2px}.done .body{opacity:.45;text-decoration:line-through}
+.dl{display:flex;justify-content:space-between;border-top:1px solid var(--line);padding:7px 0}.dl:first-child{border-top:0}.hot{color:var(--hot);font-weight:700}
+ol li{margin:6px 0}.pill{font-size:12px;color:var(--mut)}
+</style></head><body>
+<h1>Game Plan: week of Dec 28</h1>
+<div class="sub">San Jose time (PT). Tap a box when it's done; checks save on your own phone. Chronos updates this page; tell him what to change.<br>
+<span class="who D">D</span> Dean <span class="who G">G</span> Gio <span class="who A">A</span> Augie <span class="who C">C</span> Chronos</div>
+
+<div class="card"><b>The strategy in one line:</b> money first, then wheels, then sales with demos, then the product. The printers run overnight while you sleep, and Chronos handles the machines.
+<ol>
+<li><b>Cash already earned.</b> Gio has dozens of overdue invoices. Collecting part of that beats any new sale this week.</li>
+<li><b>Get mobile.</b> Tesla battery, a clean car, a haircut. You can't close deals without them.</li>
+<li><b>Sell with a demo, not a pitch.</b> One live AI receptionist call and one camera alert on a phone close faster than words.</li>
+<li><b>Product in the background.</b> The SIM shutoff box: print, solder, test.</li>
+</ol></div>
+
+<h2>Hard deadlines</h2>
+<div class="card">
+<div class="dl"><span>Gio: 4 owner items (details in Chronos)</span><span class="hot">Dec 31</span></div>
+<div class="dl"><span>Gio: card payment due</span><span class="hot">Jan 1</span></div>
+<div class="dl"><span>Dean: CA driver's license (10 days after moving in)</span><span>~Jan 7</span></div>
+<div class="dl"><span>SJSU landscape RFP pre-bid</span><span>Jan 7</span></div>
+<div class="dl"><span>Dean: Tesla CA registration (20 days)</span><span>~Jan 17</span></div>
+<div class="dl"><span>County Deep Gulch bid</span><span>Jan 25</span></div>
+<div class="dl"><span>SJSU RFP due</span><span>Feb 2</span></div>
+</div>
+
+<div id="days"></div>
+
+<h2>Things you didn't ask about (but should)</h2>
+<div class="card"><ol>
+<li><b>Gio's clients are Dean's first leads.</b> Every landscaping customer who owns a business is a warm intro for a receptionist or camera watcher.</li>
+<li><b>California paperwork for selling:</b> a San Jose business tax certificate, a CDTFA seller's permit (needed to sell the SIM box), and registering Sabr in California if it does business here. Confirm with an accountant before invoicing.</li>
+<li><b>California recording law:</b> camera watchers should be video-only with posted signs. Recording audio needs everyone's consent. The AI receptionist should say up front that the call is handled by AI and may be recorded.</li>
+<li><b>Price against the guard, not the software.</b> A liquor store already pays a human to watch. Your price is a fraction of that, so lead with the monthly savings.</li>
+<li><b>Cluster the field work.</b> Hit one corridor at a time (liquor stores on one street, flower shops in one area) so the miles don't eat the day.</li>
+<li><b>Printers work nights.</b> Queue long prints before bed, and assemble and test during the day.</li>
+<li><b>One owner per task.</b> If a task has two names, the first name owns it.</li>
+<li><b>Augie:</b> tell Chronos what you're best at, and he'll reshape your lane.</li>
+</ol></div>
+
+<script>
+const PLAN=[
+ {day:"Mon Dec 28 · today",items:[
+  ["2:15","ALL","Lock the plan","Everyone reads this page. Tell Chronos what's wrong or missing."],
+  ["2:30","D A","Tesla 12V battery","Check the model year. 2021 and newer usually have a lithium low-voltage battery that Tesla Service replaces (book mobile service in the Tesla app). Older ones use a standard 12V battery from any auto parts store."],
+  ["3:00","A D","Clean out the car","Trash, litter, food. Vacuum at a self-serve car wash, then wipe down the inside."],
+  ["3:00","G C","Gio's 4 deadline items","Chronos preps each one so it's a few clicks. Do all four today, not on the 31st."],
+  ["4:30","D","Haircut","Walk in today, or book for tomorrow at 8 AM."],
+  ["5:30","G","2-minute fix on the old Mini","System Settings → Privacy & Security → Full Disk Access: switch on Python (the contacts sync needs it)."],
+  ["6:00","D C","Sales homework","Three offers (SI, camera watcher, AI receptionist): a one-line pitch, a starting price, and the first 20 targets each. Chronos drafts, you edit."],
+  ["8:00","G A","Start the first print","SIM shutoff box base (Rev P4). Check the part fits the bed (needs 256 mm) and let it run overnight."],
+  ["night","C","Chronos overnight","Plan for the replacement phone-line receiver, the watchdog fix, the Prime backup check, and lead lists for tomorrow's routes."]]},
+ {day:"Tue Dec 29",items:[
+  ["9:00","ALL","10-minute standup","Run down this page. What's done, what's blocked."],
+  ["9:15","D","Book the DMV","CA driver's license appointment. Bring proof of your San Jose address."],
+  ["10:00","D","Field block 1: camera watchers","Liquor store corridor from Chronos's route list, about 15 doors. Goal: owner name and number, plus 3 demo bookings."],
+  ["10:00","G C","Collect money","Call the top overdue invoices. Chronos lines up the list and the talking points."],
+  ["1:00","A G","Solder and wire box #1","Two 16-pin headers on the main board, the relay, and the 24V→5V converter. Run the meter checks from the manual."],
+  ["2:30","D","Field block 2: AI receptionist","Flower shops and small storefronts. Ask how many calls they miss in a day."],
+  ["5:00","ALL","Daily review","Wins, follow-ups and tomorrow's top 3."],
+  ["night","C","Demo plan","AI receptionist demo built on Gio's ElevenLabs and Twilio (needs your OK before buying any number)."]]},
+ {day:"Wed Dec 30",items:[
+  ["9:00","ALL","Standup",""],
+  ["10:00","D","Follow-ups and demos","Call yesterday's leads back and lock in 3 demos."],
+  ["10:00","G C","Money and legal","Willowdale lien: call an attorney. Hom invoice: fix the due date."],
+  ["1:00","A G","Assemble and test box #1","Print the lid and tray overnight Tuesday. Bench-test the shutoff."],
+  ["3:00","D C","Camera watcher demo","Get one camera to send an alert to a phone. That's the whole demo."]]},
+ {day:"Thu Dec 31",items:[
+  ["9:00","G","Backstop","Anything from the Dec 31 list still open gets finished this morning."],
+  ["10:00","D","Demos","Run the demos booked on Wednesday."],
+  ["1:00","A G","Field test box #1","Install at a friendly client site or a test valve."],
+  ["","ALL","New Year's Eve","Stop early."]]},
+ {day:"Fri Jan 1 – Sun Jan 3",items:[
+  ["","ALL","Light days","Rest, plan the next week, and get ready for the SJSU pre-bid on Jan 7."],
+  ["","C","Weekly report","What closed, what's owed, and what broke and got fixed."]]}
+];
+const box=document.getElementById('days');
+PLAN.forEach((d,di)=>{const h=document.createElement('h2');h.textContent=d.day;box.append(h);
+ const c=document.createElement('div');c.className='card';
+ d.items.forEach((it,ii)=>{const id='gp-'+di+'-'+ii,[t,who,title,note]=it;
+  const row=document.createElement('label');row.className='task';
+  const cb=document.createElement('input');cb.type='checkbox';cb.checked=localStorage.getItem(id)==='1';
+  const sync=()=>{row.classList.toggle('done',cb.checked)};cb.onchange=()=>{localStorage.setItem(id,cb.checked?'1':'0');sync()};
+  const tm=document.createElement('span');tm.className='t';tm.textContent=t;
+  const b=document.createElement('div');b.className='body';
+  b.innerHTML='<b></b>'+who.split(' ').map(w=>'<span class="who '+w+'">'+w+'</span>').join('')+(note?'<div class="note"></div>':'');
+  b.querySelector('b').textContent=title;if(note)b.querySelector('.note').textContent=note;
+  row.append(cb,tm,b);c.append(row);sync();});
+ box.append(c);});
+</script>
+</body></html>
